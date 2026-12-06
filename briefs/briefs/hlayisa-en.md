@@ -9,3 +9,5 @@ so the whole test runs in English. Then play your persona as usual.
 Also report any text that is not in English, or that is cut off or badly translated.
 
 The bottom bar floats on purpose, like Instagram. Before reporting that it covers content, scroll to the end of the page.
+
+The slogan "Cada conta no seu lugar." and the number format "33,300.00 MT" stay as they are in every language on purpose. Don't report them.
