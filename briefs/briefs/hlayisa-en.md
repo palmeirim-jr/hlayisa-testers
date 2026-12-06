@@ -7,3 +7,5 @@ On the first screen, tap the "EN" chip at the top right before anything else,
 so the whole test runs in English. Then play your persona as usual.
 
 Also report any text that is not in English, or that is cut off or badly translated.
+
+The bottom bar floats on purpose, like Instagram. Before reporting that it covers content, scroll to the end of the page.
